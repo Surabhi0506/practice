@@ -14,19 +14,19 @@ def greet():
 connection = mysql.connector.connect(
     host="localhost",
     user="root",
-    password="root123",
-    database="college_db"
+    password="2706",
+    database="Student"
 )
 print("Database connected successfully!!!!")
 
 cursor = connection.cursor()
 
 query = """
-INSERT INTO students (name, email, course)
+INSERT INTO Students (name, email, course)
 VALUES (%s, %s, %s)
 """
 
-values = ("Nupur", "nupur@gmail.com", "MCA")
+values = ("Surabhi", "swara@gmail.com", "MCA")
 
 cursor.execute(query, values)
 
